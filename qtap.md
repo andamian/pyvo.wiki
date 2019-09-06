@@ -1,4 +1,4 @@
-`qtap` is a command line application for interacting with `TAP` services. It is mainly aimed at querying the services and displaying the results, but it also supports operations for creating or deleting tables. `qtap` follows the same concept used by `[sqsh](https://en.wikipedia.org/wiki/Sqsh)`.
+`qtap` is a command line application for interacting with `TAP` services. It is mainly aimed at querying the services and displaying the results, but it also supports operations for creating or deleting tables. `qtap` follows the same concept used by [sqsh](https://en.wikipedia.org/wiki/Sqsh).
 
 Main features:
 - command history (per service)
